@@ -1,6 +1,8 @@
 # Isaac Boteler — Engineering Portfolio
 
-Computer Engineering student at the **University of Maryland, Baltimore County (UMBC)** in the accelerated B.S./M.S. program (expected May 2028). My work centers on digital design, VLSI, FPGAs, and embedded systems.
+My Portfolio as of December 8th 2026. 
+
+Computer Engineering student at the **University of Maryland, Baltimore County (UMBC)** in the accelerated B.S./M.S. program. My expected graduation date is May 20th, 2028. My experience consists of digital design and the embedded stack. I am looking for internships for this upcoming summer.
 
 - **GPA:** 3.76 (Major GPA: 3.83)
 - U.S. Citizen · IEEE Student Member
