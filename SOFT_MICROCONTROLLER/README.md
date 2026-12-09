@@ -225,9 +225,13 @@ The full-CPU test runs an assembly program (`instruction_test.asm`) that exercis
 | `SW[7:0]` | J15, L16, M13, R15, R17, T18, U18, R13 | Data memory read-back address |
 | `AN[7:0]`, `CA`–`CG`, `DP` | 7-segment display | Output byte, one bit per digit |
 
-## What I Learnedd
+## What I Learned
 
 - How to design a multi-cycle control unit around real memory latency, instead of assuming memory responds right away
 - How to integrate vendor IP (JTAG-to-AXI, AXI BRAM controller, Block Memory Generator) with hand-written RTL
 - How to read Vivado timing reports and trace a failing path back to a specific register
 - How much verification effort self-checking, bottom-up testbenches save compared with checking waveforms by hand
+
+## Skills
+
+Testing and Verification · AMD Vivado · SystemVerilog · AXI · Synthesis · FPGA design
