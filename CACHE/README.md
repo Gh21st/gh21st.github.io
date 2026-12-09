@@ -131,3 +131,7 @@ A read miss runs: start → READ_MISS → 6 × WAIT → PREP → 4 × (LOAD, HOL
 - **Functional:** Unit testbenches for the controller and cache block, then the full chip against the course stimulus, all in structural VHDL (waveforms above).
 - **Physical:** Full custom layout in Cadence Virtuoso, clean on DRC and LVS against the imported schematic.
 - **Layout:** Hierarchical design mixing standard CMOS and pass-transistor logic; all routing done by hand.
+
+## Skills
+
+VHDL · Cadence Virtuoso Layout · Cadence xrun, simVision · Routing and Planning · Digital Design
