@@ -6,7 +6,7 @@
 
 ## Status 
 
-Finished. I need to check with professor on whether I can upload the code and diagrams. May add full read miss functionality at a later date. 
+Finished. I need to check with professor on whether I can upload the code and diagrams. May add full read miss functionality at a later date. After learning about gate sizing and non-cmos architecture I very much want to either redo some of the logic or implement this for future projects.
 
 ## Overview
 
