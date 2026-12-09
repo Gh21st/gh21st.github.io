@@ -190,8 +190,8 @@ Each 32-bit word on Port A holds two packed instructions (`{instr[2k+1], instr[2
 - **Timing debug:** I traced a timing failure to an unaccounted register in the ALU module. The ALU registers both its inputs and its outputs, and the FSM's `ALU_WAIT` state is sized to match that two-stage latency exactly.
 - **Two-word instructions read their operand live:** For `LDI`, `JMP`, `JMPC` and `CALL`, the second word is used straight from the program memory output in the `IMM`/`PC_LD` states instead of being latched in a second register.
 - **LDIO reuses existing fields:** The `LDIO` immediate travels to the I/O register over the control unit's existing `{rd_addr, rr_addr}` outputs, so no extra datapath was needed.
-- **Single-level subroutines:** `CALL` saves its return address in one dedicated register instead of a stack. This keeps the PC simple but means subroutines cannot be nested.
-- **On-board debug port:** With SW15 high, the 7-segment display shows the data memory contents at the address on SW[7:0] instead of the I/O register. This lets me inspect memory on the real hardware.
+- **Single-level subroutines:** `CALL` saves its return address in one dedicated register. This is technically a stack of length 1. 
+- **On-board debug port:** With SW15 high, the 7-segment display shows the data memory contents at the address on SW[7:0] instead of the I/O register. This allows for easy debugging. 
 - **Coding rules:** Non-blocking assignments in sequential blocks, blocking in combinational blocks, and no inferred latches, all checked in the design checklist.
 
 ## Testing and Verification
@@ -225,7 +225,7 @@ The full-CPU test runs an assembly program (`instruction_test.asm`) that exercis
 | `SW[7:0]` | J15, L16, M13, R15, R17, T18, U18, R13 | Data memory read-back address |
 | `AN[7:0]`, `CA`–`CG`, `DP` | 7-segment display | Output byte, one bit per digit |
 
-## What I Learned
+## What I Learnedd
 
 - How to design a multi-cycle control unit around real memory latency, instead of assuming memory responds right away
 - How to integrate vendor IP (JTAG-to-AXI, AXI BRAM controller, Block Memory Generator) with hand-written RTL
